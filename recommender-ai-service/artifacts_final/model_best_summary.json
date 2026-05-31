@@ -1,0 +1,80 @@
+{
+  "model_best": "bilstm",
+  "model_type": "bilstm",
+  "all_models_summary": {
+    "rnn": {
+      "avg_accuracy": 0.637485,
+      "avg_balanced_accuracy": 0.548931,
+      "avg_precision": 0.465329,
+      "avg_recall": 0.548931,
+      "avg_macro_f1": 0.461223,
+      "avg_roc_auc": 0.767838,
+      "avg_pr_auc": 0.483045,
+      "avg_train_loss": 1.404961,
+      "avg_val_loss": 1.465856,
+      "avg_generalization_gap": 0.060895,
+      "num_runs": 6
+    },
+    "lstm": {
+      "avg_accuracy": 0.641866,
+      "avg_balanced_accuracy": 0.561089,
+      "avg_precision": 0.475667,
+      "avg_recall": 0.561089,
+      "avg_macro_f1": 0.467308,
+      "avg_roc_auc": 0.767894,
+      "avg_pr_auc": 0.483347,
+      "avg_train_loss": 1.401609,
+      "avg_val_loss": 1.463695,
+      "avg_generalization_gap": 0.062086,
+      "num_runs": 6
+    },
+    "bilstm": {
+      "avg_accuracy": 0.641936,
+      "avg_balanced_accuracy": 0.561814,
+      "avg_precision": 0.47691,
+      "avg_recall": 0.561814,
+      "avg_macro_f1": 0.467519,
+      "avg_roc_auc": 0.769347,
+      "avg_pr_auc": 0.481352,
+      "avg_train_loss": 1.400922,
+      "avg_val_loss": 1.486563,
+      "avg_generalization_gap": 0.085641,
+      "num_runs": 6
+    },
+    "gru": {
+      "avg_accuracy": 0.629027,
+      "avg_balanced_accuracy": 0.559298,
+      "avg_precision": 0.476325,
+      "avg_recall": 0.559298,
+      "avg_macro_f1": 0.459231,
+      "avg_roc_auc": 0.768678,
+      "avg_pr_auc": 0.484499,
+      "avg_train_loss": 1.407175,
+      "avg_val_loss": 1.484363,
+      "avg_generalization_gap": 0.077188,
+      "num_runs": 6
+    },
+    "bigru": {
+      "avg_accuracy": 0.653358,
+      "avg_balanced_accuracy": 0.558851,
+      "avg_precision": 0.485342,
+      "avg_recall": 0.558851,
+      "avg_macro_f1": 0.475413,
+      "avg_roc_auc": 0.77907,
+      "avg_pr_auc": 0.48373,
+      "avg_train_loss": 1.391377,
+      "avg_val_loss": 1.428043,
+      "avg_generalization_gap": 0.036666,
+      "num_runs": 6
+    }
+  },
+  "reason": "Selected 'bilstm' by highest avg_balanced_accuracy=0.5618; avg_macro_f1=0.4675; tie-breakers avg_pr_auc=0.4814, avg_roc_auc=0.7693, generalization_gap=0.0856.",
+  "datasets_used": [
+    "hm_fashion",
+    "instacart",
+    "multi_category_store",
+    "retailrocket",
+    "synthetic_user5000",
+    "userbehavior"
+  ]
+}

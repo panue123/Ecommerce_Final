@@ -1,0 +1,89 @@
+session=1  intent=compare  segment=casual_browser
+  search -> click -> click -> view -> view -> view -> compare -> view -> compare -> compare -> compare -> compare -> view -> add_to_cart
+
+session=2  intent=compare  segment=casual_browser
+  search -> view -> click -> view -> view -> view -> view -> compare -> compare -> compare -> wishlist -> view -> view -> view -> compare -> compare -> add_to_cart
+
+session=3  intent=browse  segment=casual_browser
+  search -> wishlist -> click -> view -> compare -> wishlist
+
+session=4  intent=browse  segment=casual_browser
+  search -> view -> click -> click -> view -> compare -> compare -> wishlist
+
+session=5  intent=compare  segment=casual_browser
+  search -> view -> click -> click -> click -> view -> view -> compare -> compare -> view -> view -> compare -> view -> wishlist
+
+session=7  intent=browse  segment=casual_browser
+  search -> click -> view -> view -> click -> view -> view -> compare -> search
+
+session=6  intent=browse  segment=casual_browser
+  search -> click -> view -> view -> view -> click -> compare -> compare -> wishlist
+
+session=8  intent=compare  segment=casual_browser
+  search -> click -> view -> compare -> compare -> compare -> view -> compare -> compare -> wishlist
+
+session=9  intent=review_share  segment=loyal_buyer
+  purchase -> rate_product -> rate_product -> share -> share -> view
+
+session=10  intent=buy  segment=loyal_buyer
+  search -> view -> view -> view -> view -> view -> click -> compare -> add_to_cart -> add_to_cart -> add_to_cart -> purchase -> share
+
+session=11  intent=buy  segment=loyal_buyer
+  search -> click -> compare -> view -> view -> view -> view -> view -> add_to_cart -> add_to_cart -> purchase -> purchase -> purchase -> click -> rate_product
+
+session=12  intent=buy  segment=loyal_buyer
+  search -> view -> view -> view -> view -> view -> view -> add_to_cart -> add_to_cart -> purchase -> purchase -> purchase -> share
+
+session=13  intent=review_share  segment=loyal_buyer
+  purchase -> rate_product -> rate_product -> share -> view
+
+session=14  intent=buy  segment=loyal_buyer
+  search -> click -> compare -> view -> view -> view -> add_to_cart -> click -> purchase -> purchase -> purchase -> rate_product
+
+session=15  intent=compare  segment=loyal_buyer
+  search -> search -> click -> click -> click -> view -> view -> view -> compare -> view -> compare -> click -> add_to_cart
+
+session=16  intent=compare  segment=deal_hunter
+  search -> view -> view -> compare -> compare -> compare -> compare -> add_to_cart
+
+session=19  intent=abandon  segment=deal_hunter
+  search -> compare -> view -> click -> view -> view -> add_to_cart -> remove_from_cart -> remove_from_cart -> view
+
+session=17  intent=browse  segment=deal_hunter
+  search -> view -> view -> view -> view
+
+session=18  intent=compare  segment=deal_hunter
+  search -> view -> click -> view -> view -> view -> compare -> view -> view -> compare -> compare -> compare -> wishlist
+
+session=20  intent=compare  segment=loyal_buyer
+  search -> view -> click -> click -> view -> view -> compare -> compare -> view -> compare -> view -> add_to_cart
+
+session=21  intent=buy  segment=loyal_buyer
+  search -> view -> view -> view -> view -> compare -> compare -> view -> view -> add_to_cart -> purchase -> rate_product
+
+session=24  intent=buy  segment=loyal_buyer
+  search -> view -> view -> view -> compare -> view -> view -> view -> compare -> view -> add_to_cart -> add_to_cart -> purchase -> purchase -> click -> share
+
+session=22  intent=browse  segment=loyal_buyer
+  search -> click -> click -> view -> click -> view -> compare -> compare -> wishlist
+
+session=23  intent=compare  segment=loyal_buyer
+  search -> view -> view -> view -> view -> compare -> compare -> compare -> compare -> wishlist
+
+session=25  intent=review_share  segment=reviewer
+  purchase -> search -> rate_product -> rate_product -> share -> share -> search
+
+session=26  intent=review_share  segment=reviewer
+  purchase -> rate_product -> rate_product -> rate_product -> share -> share -> share -> view
+
+session=29  intent=buy  segment=reviewer
+  search -> click -> view -> view -> view -> view -> compare -> add_to_cart -> add_to_cart -> add_to_cart -> purchase -> rate_product
+
+session=27  intent=review_share  segment=reviewer
+  purchase -> rate_product -> rate_product -> share -> view
+
+session=28  intent=browse  segment=reviewer
+  search -> view -> click -> view -> view -> compare -> view -> search
+
+session=30  intent=compare  segment=comparer
+  search -> view -> view -> view -> wishlist -> view -> view -> view -> compare -> compare -> compare -> compare -> view -> view -> wishlist

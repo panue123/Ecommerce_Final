@@ -1,0 +1,63 @@
+{
+  "n_users": 5000,
+  "n_sessions": 17477,
+  "n_interactions": 189535,
+  "n_products": 5000,
+  "n_categories": 8,
+  "n_behaviors": 10,
+  "behaviors": [
+    "search",
+    "view",
+    "add_to_cart",
+    "purchase",
+    "rate_product",
+    "wishlist",
+    "remove_from_cart",
+    "click",
+    "compare",
+    "share"
+  ],
+  "action_distribution": {
+    "search": 21147,
+    "click": 21574,
+    "view": 64450,
+    "compare": 29025,
+    "add_to_cart": 15939,
+    "wishlist": 5249,
+    "purchase": 11237,
+    "rate_product": 7909,
+    "share": 8638,
+    "remove_from_cart": 4367
+  },
+  "intent_distribution": {
+    "compare": 4376,
+    "browse": 3819,
+    "review_share": 2963,
+    "buy": 4147,
+    "abandon": 2172
+  },
+  "constraint_violations": {
+    "share_before_purchase": 0,
+    "rate_before_purchase": 0,
+    "remove_before_cart": 0,
+    "total_sessions": 17477
+  },
+  "columns": [
+    "user_id",
+    "session_id",
+    "step",
+    "product_id",
+    "category",
+    "sub_category",
+    "action",
+    "timestamp",
+    "price",
+    "rating",
+    "cart_value",
+    "dwell_time",
+    "device",
+    "source",
+    "intent",
+    "segment"
+  ]
+}
